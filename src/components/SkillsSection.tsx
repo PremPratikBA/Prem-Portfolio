@@ -5,12 +5,12 @@ import { Code2, Settings, Users, Database, Wrench, Globe } from 'lucide-react';
 
 const getIconForGroup = (group: string) => {
   switch (group) {
-    case 'Core BA': return <Settings className="w-5 h-5" />;
-    case 'Process & Modelling': return <Code2 className="w-5 h-5" />;
-    case 'Agile & Delivery': return <Users className="w-5 h-5" />;
-    case 'Data & Analytics': return <Database className="w-5 h-5" />;
+    case 'Business Analysis': return <Settings className="w-5 h-5" />;
+    case 'Functional Design & Data': return <Code2 className="w-5 h-5" />;
+    case 'Delivery & Agile': return <Users className="w-5 h-5" />;
+    case 'Testing & Release': return <Database className="w-5 h-5" />;
     case 'Tools': return <Wrench className="w-5 h-5" />;
-    case 'Domains': return <Globe className="w-5 h-5" />;
+    case 'Logistics Domain': return <Globe className="w-5 h-5" />;
     default: return <Settings className="w-5 h-5" />;
   }
 };

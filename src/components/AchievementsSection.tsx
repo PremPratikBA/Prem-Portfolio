@@ -151,7 +151,7 @@ export const AchievementsSection: React.FC = () => {
                 {resumeData.awards.map((award, index) => (
                   <div key={index} className="space-y-2">
                     <h4 className="text-xl font-semibold text-white">{award.title}</h4>
-                    <p className="text-white/70 max-w-2xl leading-relaxed">{award.description}</p>
+                    {award.description && <p className="text-white/70 max-w-2xl leading-relaxed">{award.description}</p>}
                   </div>
                 ))}
               </div>

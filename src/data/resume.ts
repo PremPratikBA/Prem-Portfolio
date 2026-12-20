@@ -1,16 +1,16 @@
 export const resumeData = {
   basics: {
     name: "PREM PRATIK SENAPATY",
-    title: "Agile Business Analyst & Scrum Master",
-    summary: "Business Analyst and Scrum Master with nearly 4 years of experience working with global clients including Shell, 3M, Johnson & Johnson, and Harman adept at leading cross-functional agile teams to deliver customised solutions aligned to business goals. Recognised for bridging technical and business perspectives, fostering team accountability, and streamlining project delivery for complex multi-client environments.",
+    title: "Functional Business Analyst | Logistics & Supply Chain SaaS",
+    summary: "Functional Business Analyst with 4+ years of experience in logistics, supply chain and B2B e-commerce, delivering for global clients including Shell, 3M, Roche Diagnostics, Kerry and Gildan. Owns the full requirements lifecycle, from stakeholder workshops and AS-IS/TO-BE process design to BRD/FRD, user stories, API data mapping, UAT and go-live. Brings working knowledge of shipment booking, cargo consolidation, container planning and freight audit, including AI-driven product features. Also handles sprint facilitation and delivery coordination on client projects, taking features from requirement to release.",
     location: "Bhubaneswar, India",
     email: "senapatyprem@gmail.com",
     phone: "+91 8249137581",
     links: [
       "https://www.linkedin.com/in/prem-pratik-senapaty",
-      "https://prem-portfolio-six.vercel.app/-"
+      "https://prem-portfolio-six.vercel.app/"
     ],
-    experience: "4 Years"
+    experience: "4+ Years"
   },
   experience: [
     {
@@ -18,38 +18,42 @@ export const resumeData = {
       role: "Business Analyst & Scrum Master",
       dates: "Sep 2024 – Present",
       location: "Bhubaneswar, India",
+      client: "3M, Shell, Kerry Ingredients, Gildan, Harman, Roche Diagnostics",
       projects: [
         {
-          name: "Xonar Control Tower (Sep 2024- Mar 2025)",
-          clients: "Shell, 3M, Harman, Roche, Kerry, Johnson & Johnson, Levi’s, PSA BDP",
+          name: "Xonar Control Tower",
+          dates: "Sep 2024 – Present",
+          description: "End-to-end shipment booking platform connecting shippers, LSPs (3PL, 4PL) and customs officials in one application. Includes the Order Management module for purchase order consolidation and AI-driven container planning.",
           bullets: [
-            "End-to-end shipment booking platform integrating shippers, LSPs (3PL and 4PL), and customs officials into a single application.",
-            "Replaced a manual, email-driven shipment booking process with an automated end-to-end system, reducing cargo planning cycle time by 2 days and cutting administrative processing costs per-shipment by 30% through automated API workflows.",
-            "Owned the full requirements lifecycle for 4+ modules, conducted stakeholder workshops, built Figma wireframes, and wrote acceptance criteria. Owned end-to-end for Xonar Control Tower which includes 6 Epics, 14 Features, 140 user stories, 6 REST API contracts, 400+ daily users across 3 time zones.",
-            "Boosted SLA adherence from 85% to 98% for 500+ support tickets via support team collaboration and Jira dashboards."
+            "Mapped the AS-IS email-driven booking process and designed TO-BE workflows in BPMN, then automated it end to end, cutting cargo planning cycle time by 2 days and administrative processing cost per shipment by 30% through API workflows.",
+            "Authored the BRD and FRD and owned 6 epics, 14 features and 140 user stories with acceptance criteria, including 6 REST API contracts, gathered through stakeholder workshops and validated with Figma wireframes. The platform serves 400+ daily users across 3 time zones.",
+            "Delivered the Order Management MVP in 6 weeks, using MoSCoW prioritisation to lock scope to purchase order consolidation logic, 3 REST API integrations and a carrier selection engine. Received a formal written commendation from program leads.",
+            "Elicited requirements for AI-driven container planning, working with data engineering to define data pipelines, data dictionaries and mappings for the inputs used to estimate container requirements.",
+            "Set up a structured change request process (impact analysis, sizing, prioritisation, grooming, estimation and sprint backlog creation), closing CRs faster and lifting SLA adherence from 85% to 98% across 500+ support tickets.",
+            "Own ongoing enhancement CRs for Shell (partial Cargo Plan approval, combining Cargo Plans into one booking) and bulk document upload across bookings: running gap analysis with the client, writing user stories and building HTML mock-ups.",
+            "Wrote functional test scenarios and led UAT for 3 global user groups across 2 time zones, tracing each requirement to its test cases through an RTM up to go-live sign-off and hypercare."
           ]
         },
         {
-          name: "Order Management (Apr 2025 – Nov 2025)",
-          clients: "Shell, 3M, Harman, Roche, Kerry, Johnson & Johnson, Levi’s, PSA BDP",
+          name: "Freight Audit",
+          dates: "Dec 2025 – Present",
+          description: "AI-powered SaaS that automates freight invoice auditing, validates carrier billing, checks contract compliance and manages disputes for 3PL and logistics businesses.",
           bullets: [
-            "Cargo consolidation and planning software enabling customers to upload purchase orders, apply business rules, and use AI- driven container planning to optimise bookings and estimate container requirements.",
-            "Delivered an Order Management MVP in 6 weeks with a 5-member squad. Scope included purchase order consolidation logic, 3 REST API integrations, and a carrier selection engine. Received formal written commendation from program leads.",
-            "Elicited requirements for the AI-driven container planning module, collaborating with data engineering to define data pipelines, map training inputs, and establish algorithmic confidence thresholds for carrier billing validation.",
-            "Drove 7-member squad velocity from 22 to 41 story points/sprint; sprint completion from 70% to 92% in 3 months via dependency mapping & daily blocker SLAs (ADO Sprint + dashboard).",
-            "Led the design and execution of UAT for three global user groups across two time zones, reducing post-launch change requests by 25% compared to prior releases."
-          ]
-        },
-        {
-          name: "Freight Audit (Dec 2025 – present)",
-          clients: "Shell, 3M, Harman, Roche, Kerry, Johnson & Johnson, Levi’s, PSA BDP",
-          bullets: [
-            "AI-powered SaaS solution that automates freight invoice auditing, validates carrier billing accuracy, ensures contract compliance, and streamlines dispute management for 3PL and logistics businesses.",
-            "Led requirement workshops, backlog grooming to identify gaps, dependencies, and risks, Reducing change request rework by 25% (from 12 to 9 per release) by implementing structured walk-throughs with client leads before sprint kick-off.",
-            "Defined data mappings, request/response JSON schemas, and error-handling flows for 6 third-party REST API integrations. Serving as the single point of contact between clients, vendors, and engineering during integration sprints."
+            "Ran requirement workshops and gap analysis with client leads, documenting audit rules, exceptions and dispute flows as use cases, with structured walkthroughs before each sprint kick-off.",
+            "Elicited requirements for AI-driven invoice validation, working with data engineering to define data pipelines, map training inputs and set confidence thresholds for carrier billing validation.",
+            "Defined data mappings, request/response JSON schemas and error-handling flows for 6 third-party REST API integrations, validating responses in Postman and data with SQL. Single point of contact for clients, vendors and engineering during integration sprints."
           ]
         }
       ]
+    },
+    {
+      company: "Career Break",
+      role: "Career Break",
+      dates: "Mar 2024 – Aug 2024",
+      location: "",
+      note: "Family commitments",
+      isBreak: true,
+      bullets: []
     },
     {
       company: "Knack Systems and Services",
@@ -58,126 +62,134 @@ export const resumeData = {
       location: "Hyderabad, India",
       client: "Electrolux, Frigidaire",
       bullets: [
-        "Defined requirements for a B2B e-commerce platform (SAP Hybris) serving client’s global dealer network. The scope covered bulk ordering, custom factory-source selection, and multi-currency pricing across 5 regions.",
-        "Owned backlog grooming across 8+ releases for the client; reduced sprint spillover rate from 40% to 20% by implementing dependency-first prioritization, achieving consistent velocity of approximately 40 story points per sprint.",
-        "Coordinated QA and UAT execution, including test case validation, regression testing, and go-live sign-offs, resulting in 90%+ defect-free deployments and a 20% reduction in post-production issues.",
-        "Created Confluence knowledge base with 20+ wiki pages/UAT templates, cutting BA onboarding from 4 weeks to 2 weeks."
+        "Defined requirements in FSDs and use cases for a B2B e-commerce platform on SAP Commerce Cloud (Hybris) serving the client’s global dealer network, covering bulk ordering, custom factory-source selection and multi-currency pricing across 5 regions.",
+        "Owned backlog grooming across 8+ releases and cut the sprint spillover rate from 40% to 20% through dependency mapping and dependency-first prioritisation.",
+        "Coordinated QA and UAT, including test case validation, regression testing and go-live sign-offs, achieving 90%+ defect-free deployments and 20% fewer post-production issues.",
+        "Built a Confluence knowledge base of 20+ wiki pages, process flows and UAT templates, cutting BA onboarding time from 4 weeks to 2."
       ]
     }
   ],
   achievements: [
     {
-      metric: "5+",
-      context: "formal written commendations from Shell, Kerry, Roche, and J&J program leads for on-time delivery and requirement accuracy"
-    },
-    {
-      metric: "90%+",
-      context: "defect-free deployments and a 20% reduction in post-production issues"
-    },
-    {
-      metric: "70% to 92%",
-      context: "sprint completion in 3 months via dependency mapping & daily blocker SLAs"
-    },
-    {
-      metric: "25%",
-      context: "reduction in change request rework by implementing structured walk-throughs"
-    },
-    {
-      metric: "6 weeks",
-      context: "delivered an Order Management MVP with a 5-member squad"
-    },
-    {
       metric: "2 days & 30%",
-      context: "reduced cargo planning cycle time and cut administrative processing costs per-shipment"
+      context: "cut from cargo planning cycle time and per-shipment admin cost by replacing an email-based booking process with an automated system"
     },
     {
       metric: "85% to 98%",
-      context: "boosted SLA adherence for 500+ support tickets"
+      context: "SLA adherence across 500+ support tickets after setting up a structured change request process"
+    },
+    {
+      metric: "6+",
+      context: "formal written commendations from Shell, Kerry, Roche and Johnson & Johnson program leads"
+    },
+    {
+      metric: "140",
+      context: "user stories across 6 epics and 14 features, owned end to end for Xonar Control Tower"
+    },
+    {
+      metric: "400+",
+      context: "daily users across 3 time zones on the Xonar platform"
+    },
+    {
+      metric: "6 weeks",
+      context: "to deliver the Order Management MVP"
+    },
+    {
+      metric: "6",
+      context: "third-party REST API integrations specified for Freight Audit"
     },
     {
       metric: "40% to 20%",
-      context: "reduced sprint spillover rate by implementing dependency-first prioritization"
+      context: "sprint spillover rate, through dependency-first prioritisation"
+    },
+    {
+      metric: "90%+",
+      context: "defect-free deployments, with 20% fewer post-production issues"
     },
     {
       metric: "4 to 2 weeks",
-      context: "cut BA onboarding time by creating Confluence knowledge base"
+      context: "BA onboarding time, through a Confluence knowledge base"
+    },
+    {
+      metric: "13",
+      context: "interns trained in BA fundamentals for the Campus to Corporate Connect program"
     }
   ],
   projects: [],
   skills: [
     {
-      group: "Core Competencies",
-      items: "End-to-End Product Lifecycle, Requirement Gathering and Documentation, Epics/Features/ User story writing, AI/ML Product Requirements, Process Re-engineering (AS-IS/TO-BE), Gap & Root Cause Analysis (RCA), RACI & Stakeholder Matrices"
+      group: "Business Analysis",
+      items: "Requirement workshops, BRD, FRD/FSD, Use cases, User stories & acceptance criteria, AS-IS/TO-BE process mapping, Gap analysis, CR impact analysis, Requirements Traceability Matrix (RTM)"
     },
     {
-      group: "Technical Analysis",
-      items: "REST API Integrations (JSON), Data Mapping & Pipelines, System Architecture Modelling (UML/BPMN 2.0), B2B E-commerce workflows"
+      group: "Functional Design & Data",
+      items: "BPMN process flows, Figma wireframes, HTML mock-ups, Data dictionaries & data mapping, REST API & JSON specifications, AI/ML feature requirements"
     },
     {
-      group: "Agile & Strategy",
-      items: "Scrum Ceremonies, Change Request Management, Product Backlog Ownership, MoSCoW & Kano Prioritization, UAT Execution, Release Management & Hyper-care"
+      group: "Testing & Release",
+      items: "Functional test scenarios, UAT planning & execution, Regression testing, Go-live sign-off, Hypercare"
     },
     {
-      group: "Tools & Tech Stack",
-      items: "Jira, Azure DevOps, Confluence, Figma, SAP Hybris, Postman, SQL, Visio/ Lucidchart"
+      group: "Logistics Domain",
+      items: "Shipment booking, Purchase order management, Cargo consolidation, Container planning, Freight audit & invoice validation, Carrier & LSP (3PL, 4PL) integration, Customs workflows"
+    },
+    {
+      group: "Delivery & Agile",
+      items: "Backlog grooming, MoSCoW prioritisation, Sizing & estimation, Sprint planning, Scrum facilitation"
+    },
+    {
+      group: "Tools",
+      items: "Jira, Azure DevOps, Confluence, Figma, Postman, SQL, Visio, Lucidchart, SAP Commerce Cloud (Hybris)"
     }
   ],
   education: [
     {
       institution: "Amity Business School",
       location: "India",
-      degree: "Master of Business Administration (MBA) | GPA: 8.5 / 10",
-      dates: "2020 - 2022"
+      degree: "MBA, Marketing & Sales | CGPA 8.5 / 10",
+      dates: "2020 – 2022"
+    },
+    {
+      institution: "Ravenshaw University",
+      location: "Cuttack, India",
+      degree: "Bachelor of Commerce (B.Com) | CGPA 7.9 / 10",
+      dates: ""
     }
   ],
   certifications: [
-    "Business Analyst Professional Training (35 PD hours) — IIBA-Endorsed, Trainsmart Academy",
-    "Agile Scrum Master Training — IIBA-Endorsed, Trainsmart Academy",
-    "Agile Product Owner Training — IIBA-Endorsed, Trainsmart Academy",
-    "Scrum Foundation Professional Certificate – Foundational certification in Scrum",
-    "Google Data Analytics Professional - Issued by Google via Coursera",
-    "Google Agile Project Management – Issued by Google via Coursera"
+    "IIBA-endorsed training, Trainsmart Academy: Business Analysis Professional (35 PD hours), Agile Product Owner, Agile Scrum Master",
+    "Google Data Analytics Professional Certificate, Google via Coursera",
+    "Google Agile Project Management, Google via Coursera"
   ],
   awards: [
     {
-      title: "Client Appreciation",
-      description: "Received 5+ formal written commendations from Shell, Kerry, Roche, and J&J program leads for on-time delivery and requirement accuracy (Attached in Portfolio)"
+      title: "Customer Appreciation Award",
+      description: ""
     },
     {
-      title: "Hackathon Award",
-      description: "Awarded ‘Best Presenter’ for delivering the product demo of the “Rate Parser” hackathon project at Cozentus."
+      title: "Client Recognition",
+      description: "6+ formal written commendations from Shell, Kerry, Roche and Johnson & Johnson program leads for on-time delivery and requirement accuracy. Selected feedback below."
+    },
+    {
+      title: "Intern Trainer",
+      description: "Trained 13 interns in BA fundamentals and logistics scenarios as a volunteer trainer for the company’s Campus to Corporate Connect program."
+    },
+    {
+      title: "Best Presenter, Cozentus Hackathon",
+      description: "Presented the product demo of the “Rate Parser” project."
     },
     {
       title: "Peer Appreciation Award",
-      description: "Voted best team player for cross-functional collaboration, delivery ownership, and consistent team support."
+      description: "Voted best team player for cross-functional collaboration and delivery ownership."
     }
   ],
   clientFeedbacks: [
-    {
-      id: 1,
-      image: "/feedbacks/feedback1.jpg",
-      alt: "Client Feedback 1"
-    },
-    {
-      id: 2,
-      image: "/feedbacks/feedback2.jpg",
-      alt: "Client Feedback 2"
-    },
-    {
-      id: 3,
-      image: "/feedbacks/feedback3.jpg",
-      alt: "Client Feedback 3"
-    },
-    {
-      id: 4,
-      image: "/feedbacks/feedback4.png",
-      alt: "Client Feedback 4"
-    },
-    {
-      id: 5,
-      image: "/feedbacks/feedback5.png",
-      alt: "Client Feedback 5"
-    }
+    { id: 6, image: "/feedbacks/feedback6.png", alt: "Client feedback from PSA BDP" },
+    { id: 1, image: "/feedbacks/feedback1.jpg", alt: "Client feedback 1" },
+    { id: 5, image: "/feedbacks/feedback5.png", alt: "Client feedback 5" },
+    { id: 2, image: "/feedbacks/feedback2.jpg", alt: "Client feedback 2" },
+    { id: 3, image: "/feedbacks/feedback3.jpg", alt: "Client feedback 3" },
+    { id: 4, image: "/feedbacks/feedback4.png", alt: "Client feedback 4" }
   ],
   extra: []
 };

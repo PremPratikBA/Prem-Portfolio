@@ -33,7 +33,16 @@ export const ExperienceSection: React.FC = () => {
           <div className="absolute left-[15px] md:left-[31px] top-8 bottom-8 w-[2px] bg-gradient-to-b from-blue-500/50 via-indigo-500/50 to-purple-500/50 rounded-full hidden sm:block"></div>
 
           <div className="space-y-8">
-            {resumeData.experience.map((exp, index) => (
+            {resumeData.experience.map((exp: any, index) => exp.isBreak ? (
+              <div key={index} className="relative sm:pl-12 md:pl-20">
+                <div className="absolute left-[10px] md:left-[26px] top-1/2 -translate-y-1/2 w-3 h-3 rounded-full bg-black border-2 border-white/30 z-10 hidden sm:block" />
+                <div className="px-6 md:px-8 py-4 rounded-2xl border border-dashed border-white/10 bg-white/[0.02] flex flex-wrap items-center gap-x-4 gap-y-1 text-sm font-mono text-white/50">
+                  <span className="text-white/70">{exp.role}</span>
+                  <span className="flex items-center gap-1"><Calendar className="w-4 h-4" />{exp.dates}</span>
+                  <span>{exp.note}</span>
+                </div>
+              </div>
+            ) : (
               <div key={index} className="relative sm:pl-12 md:pl-20">
                 {/* Timeline Dot */}
                 <motion.div
@@ -79,7 +88,7 @@ export const ExperienceSection: React.FC = () => {
                   <div className="flex items-center justify-between md:justify-end gap-4">
                     {exp.client && (
                       <span className="px-3 py-1 text-xs font-medium text-indigo-300 bg-indigo-500/10 rounded-full border border-indigo-500/20">
-                        Client: {exp.client}
+                        Clients: {exp.client}
                       </span>
                     )}
                     <motion.div
@@ -108,17 +117,20 @@ export const ExperienceSection: React.FC = () => {
                               <h4 className="text-lg font-medium text-indigo-200 flex items-center gap-2">
                                 {proj.name}
                                 <span className="text-xs font-mono text-white/40 bg-white/5 px-2 py-1 rounded">
-                                  {proj.clients}
+                                  {proj.dates}
                                 </span>
                               </h4>
+                              {proj.description && (
+                                <p className="text-sm text-white/50 italic leading-relaxed">{proj.description}</p>
+                              )}
                               <ul className="space-y-3">
                                 {proj.bullets.map((bullet, bIndex) => (
                                   <li key={bIndex} className="flex items-start gap-3 text-white/70 leading-relaxed">
                                     <CheckCircle2 className="w-5 h-5 text-emerald-400/70 shrink-0 mt-0.5" />
                                     <span>
                                       {/* Highlight numbers/percentages */}
-                                      {bullet.split(/(\d+%?|~\d+%?|~\d+\s\w+)/g).map((part, i) => 
-                                        /(\d+%?|~\d+%?|~\d+\s\w+)/.test(part) ? (
+                                      {bullet.split(/(\b\d+%?(?![A-Za-z]))/g).map((part, i) => 
+                                        /^\d+%?$/.test(part) ? (
                                           <span key={i} className="text-emerald-300 font-semibold bg-emerald-500/10 px-1 rounded">{part}</span>
                                         ) : (
                                           <span key={i}>{part}</span>
@@ -136,8 +148,8 @@ export const ExperienceSection: React.FC = () => {
                               <li key={bIndex} className="flex items-start gap-3 text-white/70 leading-relaxed">
                                 <CheckCircle2 className="w-5 h-5 text-emerald-400/70 shrink-0 mt-0.5" />
                                 <span>
-                                  {bullet.split(/(\d+%?|~\d+%?|~\d+\s\w+)/g).map((part, i) => 
-                                    /(\d+%?|~\d+%?|~\d+\s\w+)/.test(part) ? (
+                                  {bullet.split(/(\b\d+%?(?![A-Za-z]))/g).map((part, i) => 
+                                    /^\d+%?$/.test(part) ? (
                                       <span key={i} className="text-emerald-300 font-semibold bg-emerald-500/10 px-1 rounded">{part}</span>
                                     ) : (
                                       <span key={i}>{part}</span>

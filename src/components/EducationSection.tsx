@@ -30,8 +30,8 @@ export const EducationSection: React.FC = () => {
                   <h3 className="text-2xl font-bold text-white mb-1">{edu.institution}</h3>
                   <div className="flex items-center gap-3 text-sm text-white/60 font-mono mb-4">
                     <span>{edu.location}</span>
-                    <span className="w-1 h-1 rounded-full bg-white/30"></span>
-                    <span>{edu.dates}</span>
+                    {edu.dates && <span className="w-1 h-1 rounded-full bg-white/30"></span>}
+                    {edu.dates && <span>{edu.dates}</span>}
                   </div>
                   <p className="text-lg text-indigo-200">{edu.degree}</p>
                 </div>
